@@ -4,7 +4,7 @@ from torch.utils.data import DataLoader
 from models.yolo import YOLO
 from utils.dataset import YOLODataset
 from utils.loss import YOLOLoss
- 
+  
 
 # Configuration
 IMAGE_SIZE = 448
